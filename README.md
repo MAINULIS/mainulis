@@ -92,12 +92,11 @@ At Softoryze, I automate deployments with CI/CD and Infrastructure as Code, buil
 
 
 ## 📈 Contribution Activity
-
 <p align="center">
   <a href="https://github.com/MAINULIS">
     <img
-      src="https://github-readme-activity-graph.vercel.app/graph?username=MAINULIS&bg_color=0d1117&color=58a6ff&line=3b82f6&point=58a6ff&area=true&hide_border=true&custom_title=Mainul%20Islam%27s%20Contribution%20Graph"
-      alt="Mainul's Contribution Graph"
+      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=MAINULIS&bg_color=0b1220&color=c9d1d9&line=3b82f6&point=58a6ff&area=true&hide_border=true&custom_title=Mainul%20Islam%27s%20Contribution%20Graph"
+      alt="GitHub Contribution Graph"
       width="100%"
     />
   </a>
